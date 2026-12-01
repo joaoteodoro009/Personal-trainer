@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://personaltrainer.vercel.app/sitemap.xml

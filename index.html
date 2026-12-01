@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maria Eduarda | Personal Trainer de Treino Funcional em Pedro Leopoldo – MG</title>
+<meta name="description" content="Treino funcional personalizado com a personal trainer Maria Eduarda (CREF 054551-G/MG) no Movimente-Se Espaço Funcional, Vera Cruz de Minas, Pedro Leopoldo – MG.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://personaltrainer.vercel.app/">
+<meta name="theme-color" content="#0A0A0B">
+
+<!-- Ícones -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<!-- Como o link aparece ao ser compartilhado (WhatsApp, Instagram, Facebook) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Maria Eduarda – Personal Trainer">
+<meta property="og:title" content="Maria Eduarda | Treino funcional em Pedro Leopoldo">
+<meta property="og:description" content="Treino forte. Perto de você. Aulas personalizadas no Movimente-Se Espaço Funcional, Vera Cruz de Minas.">
+<meta property="og:url" content="https://personaltrainer.vercel.app/">
+<meta property="og:image" content="https://personaltrainer.vercel.app/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maria Eduarda, personal trainer, de braços cruzados ao lado do título Treino forte. Perto de você.">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Dados para o Google entender o negócio (Schema.org) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Maria Eduarda – Personal Trainer Funcional",
+  "description": "Treino funcional personalizado com a personal trainer Maria Eduarda (CREF 054551-G/MG) no Movimente-Se Espaço Funcional, Vera Cruz de Minas, Pedro Leopoldo – MG.",
+  "url": "https://personaltrainer.vercel.app/",
+  "image": "https://personaltrainer.vercel.app/img/compartilhar.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Nossa Sra. do Rosário, 99",
+    "addressLocality": "Pedro Leopoldo",
+    "addressRegion": "MG",
+    "postalCode": "33257-635",
+    "addressCountry": "BR"
+  },
+  "areaServed": "Pedro Leopoldo – MG",
+  "containedInPlace": {
+    "@type": "Place",
+    "name": "Movimente-Se Espaço Funcional"
+  },
+  "sameAs": [
+    "https://www.instagram.com/personalmariaeduarda"
+  ],
+  "employee": {
+    "@type": "Person",
+    "name": "Maria Eduarda",
+    "jobTitle": "Personal Trainer",
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Registro profissional",
+      "name": "CREF 054551-G/MG"
+    },
+    "sameAs": [
+      "https://www.instagram.com/personalmariaeduarda"
+    ]
+  }
+}
+</script>
+
+<link rel="preload" href="fonts/instrument-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>
+  // O site sempre abre no início: o navegador não volta para onde a pessoa parou,
+  // e um "#seção" no fim do link é ignorado e apagado do endereço.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  window.scrollTo(0, 0);
+</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#inicio" aria-label="Maria Eduarda, início">
+    <span class="brand-mark" aria-hidden="true">ME</span>
+    <span class="brand-name">Maria Eduarda</span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="#metodo">Como funciona</a>
+    <a href="#treinos">Treinos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#onde">Onde atendo</a>
+  </nav>
+  <a class="btn btn-dark" href="https://w.app/gt8bs0" target="_blank" rel="noopener">Agendar aula</a>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="hero-bg" id="hero-bg" aria-hidden="true"><canvas></canvas></div>
+  <div class="hero-copy">
+    <p class="hero-place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Movimente-Se Espaço Funcional, Vera Cruz de Minas</p>
+    <h1><span class="line"><span>Treino forte.</span></span><span class="line"><span>Perto de você.</span></span></h1>
+    <p class="hero-lead">Treino funcional personalizado com a Maria Eduarda. Mais força, mais fôlego e mais disposição, no seu ritmo.</p>
+    <div class="actions">
+      <a class="btn btn-hot" href="https://w.app/gt8bs0" target="_blank" rel="noopener">Marcar aula</a>
+      <a class="btn btn-line" href="#onde">Ver onde fica</a>
+    </div>
+  </div>
+  <figure class="hero-photo" id="hero-photo">
+    <span class="hero-cut"><img src="img/maria-recorte.webp" srcset="img/maria-recorte-600.webp 600w, img/maria-recorte.webp 991w" sizes="(max-width: 860px) 300px, 460px" alt="Maria Eduarda, personal trainer, de braços cruzados" width="991" height="1742" fetchpriority="high"></span>
+    <figcaption class="hero-badge">
+      <span>Personal trainer</span>
+      <strong>CREF 054551-G/MG</strong>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="features" aria-labelledby="features-title">
+  <h2 id="features-title" class="sr-only">Diferenciais</h2>
+  <div class="wrap features-grid">
+    <div class="feature reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7v10M3 9.5v5M18 7v10M21 9.5v5M6 12h12"/></svg><div><h3>Treino individual</h3><p>Montado para o seu objetivo</p></div></div>
+    <div class="feature reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3.5"/><path d="M5 21c0-4 3-6.5 7-6.5s7 2.5 7 6.5"/></svg><div><h3>Acompanhamento de perto</h3><p>Correção em cada série</p></div></div>
+    <div class="feature reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><div><h3>Avaliação física</h3><p>Corpo, postura e mobilidade</p></div></div>
+    <div class="feature reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><h3>Perto de casa</h3><p>Vera Cruz de Minas, Pedro Leopoldo</p></div></div>
+  </div>
+</section>
+
+<section id="peca" class="explode" aria-label="Haltere que se desmonta ao rolar a página">
+  <div class="explode-sticky">
+    <canvas id="explode-canvas" aria-hidden="true"></canvas>
+    <div class="explode-shade" aria-hidden="true"></div>
+    <div class="explode-ui">
+      <div class="beats">
+        <div class="beat"><h2>Força real</h2><p>Força, mobilidade e fôlego para o dia a dia.</p></div>
+        <div class="beat"><h2>Cada peça importa</h2><p>Carga certa e execução correta em cada série.</p></div>
+        <div class="beat"><h2>Levante mais</h2><p>Acompanhamento próximo para você evoluir treino após treino.</p></div>
+      </div>
+      <div class="explode-bar">
+        <a class="btn btn-hot" href="https://w.app/gt8bs0" target="_blank" rel="noopener">Marcar aula</a>
+        <div class="bar" aria-hidden="true"><span id="explode-fill"></span></div>
+        <span class="explode-step" id="explode-step">1 / 3</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="metodo" class="method">
+  <div class="wrap">
+    <div class="method-head reveal">
+      <h2>Como funciona</h2>
+      <p>Tudo começa com uma conversa e uma avaliação. Depois, o treino é reavaliado de tempos em tempos e ajustado à sua evolução.</p>
+    </div>
+    <div class="diagram reveal">
+      <svg viewBox="0 0 720 330" class="flow" role="img" aria-labelledby="flow-title">
+        <title id="flow-title">Etapas: conversa inicial, avaliação, depois um ciclo entre treino e reavaliação</title>
+        <path id="flow-path" d="M70 165 L360 165 A120 120 0 1 1 600 165 A120 120 0 1 1 360 165" fill="none" stroke="none"/>
+        <path class="track" d="M70 165 L360 165"/>
+        <circle class="track" cx="480" cy="165" r="120"/>
+        <path class="trail" id="flow-trail" d="M70 165 L360 165 A120 120 0 1 1 600 165 A120 120 0 1 1 360 165"/>
+        <path class="arrow" d="M470 37 l12 8 -12 8"/>
+        <path class="arrow" d="M490 277 l-12 8 12 8"/>
+        <text x="480" y="160" text-anchor="middle" class="loop-label">sempre de</text>
+        <text x="480" y="186" text-anchor="middle" class="loop-label strong">novo</text>
+        <g class="node" data-step="0"><circle cx="70" cy="165" r="30"/><text x="70" y="172" text-anchor="middle">1</text><text x="70" y="226" text-anchor="middle" class="node-label">Conversa</text></g>
+        <g class="node" data-step="1"><circle cx="215" cy="165" r="30"/><text x="215" y="172" text-anchor="middle">2</text><text x="215" y="226" text-anchor="middle" class="node-label">Avaliação</text></g>
+        <g class="node" data-step="2"><circle cx="360" cy="165" r="30"/><text x="360" y="172" text-anchor="middle">3</text><text x="360" y="226" text-anchor="middle" class="node-label">Treino</text></g>
+        <g class="node" data-step="3"><circle cx="600" cy="165" r="30"/><text x="600" y="172" text-anchor="middle">4</text><text x="600" y="226" text-anchor="middle" class="node-label">Reavaliação</text></g>
+        <circle id="flow-dot" r="9" cx="70" cy="165"/>
+      </svg>
+      <div class="steps" role="tablist" aria-label="Etapas do acompanhamento">
+        <button role="tab" data-step="0" aria-selected="true"><span>1</span>Conversa</button>
+        <button role="tab" data-step="1" aria-selected="false"><span>2</span>Avaliação</button>
+        <button role="tab" data-step="2" aria-selected="false"><span>3</span>Treino</button>
+        <button role="tab" data-step="3" aria-selected="false"><span>4</span>Reavaliação</button>
+      </div>
+      <p class="step-text" id="step-text" aria-live="polite">Você conta seus objetivos, sua rotina e seu histórico.</p>
+    </div>
+  </div>
+</section>
+
+<section id="treinos" class="plates-sec">
+  <div class="wrap">
+    <div class="plates-head reveal">
+      <h2>Escolha seu peso</h2>
+      <p>Cada cor representa um objetivo. Toque para saber mais.</p>
+    </div>
+    <div class="plates">
+      <button class="plate reveal" style="--c:#E5392B" aria-pressed="false">
+        <span class="face front"><span class="ring" aria-hidden="true"></span><span class="hole" aria-hidden="true"></span><span class="plate-name">Funcional</span></span>
+        <span class="face back">Força e equilíbrio para o dia a dia.</span>
+      </button>
+      <button class="plate reveal" style="--c:#2456E0" aria-pressed="false">
+        <span class="face front"><span class="ring" aria-hidden="true"></span><span class="hole" aria-hidden="true"></span><span class="plate-name">Emagrecimento</span></span>
+        <span class="face back">Treino intenso, com saúde.</span>
+      </button>
+      <button class="plate reveal" style="--c:#F2C230; --t:#1E1F22" aria-pressed="false">
+        <span class="face front"><span class="ring" aria-hidden="true"></span><span class="hole" aria-hidden="true"></span><span class="plate-name">Condicionamento</span></span>
+        <span class="face back">Mais fôlego e resistência.</span>
+      </button>
+      <button class="plate reveal" style="--c:#2F9E5B" aria-pressed="false">
+        <span class="face front"><span class="ring" aria-hidden="true"></span><span class="hole" aria-hidden="true"></span><span class="plate-name">Mobilidade</span></span>
+        <span class="face back">Movimentos livres, menos dores.</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="about">
+  <div class="wrap about-grid">
+    <div class="db-stage reveal">
+      <canvas id="dumbbell" role="img" aria-label="Haltere preto com anilhas gravadas Maria Eduarda Funcional, girando sobre um piso escuro que reflete"></canvas>
+      <p class="db-hint" aria-hidden="true">Arraste para girar</p>
+    </div>
+    <div class="about-copy reveal">
+      <h2>Eu sou a Maria Eduarda</h2>
+      <p>Sou personal trainer e trabalho com treino funcional. Monto treinos que cabem na sua rotina e acompanho cada série de perto, para você treinar com segurança e ver resultado.</p>
+      <p class="about-cref">Registro profissional: <strong>CREF 054551-G/MG</strong></p>
+      <a class="btn btn-ig" href="https://www.instagram.com/personalmariaeduarda" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Ver no Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="onde" class="where">
+  <div class="wrap where-grid">
+    <div class="where-copy reveal">
+      <h2>Onde atendo</h2>
+      <p class="place">Movimente-Se Espaço Funcional</p>
+      <p>R. Nossa Sra. do Rosário, 99</p>
+      <p>Vera Cruz de Minas, Pedro Leopoldo – MG</p>
+      <p class="cep">CEP 33257-635</p>
+      <div class="actions">
+        <a class="btn btn-hot" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.+Nossa+Sra.+do+Ros%C3%A1rio,+99+-+Vera+Cruz+de+Minas,+Pedro+Leopoldo+-+MG,+33257-635" target="_blank" rel="noopener">Ir até lá</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Nossa+Sra.+do+Ros%C3%A1rio,+99+-+Vera+Cruz+de+Minas,+Pedro+Leopoldo+-+MG,+33257-635" target="_blank" rel="noopener">Abrir no Google Maps</a>
+      </div>
+    </div>
+    <div class="map reveal">
+      <button class="map-load" type="button" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15025.458693532959!2d-44.050802396867!3d-19.69709248151449!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa68baf7893a7ad%3A0x90ef07fec5c17d2e!2sR.%20Nossa%20Sra.%20do%20Ros%C3%A1rio%2C%2099%20-%20Vera%20Cruz%20de%20Minas%2C%20Pedro%20Leopoldo%20-%20MG%2C%2033257-635!5e0!3m2!1spt-BR!2sbr!4v1796145630366!5m2!1spt-BR!2sbr" data-title="Mapa: R. Nossa Sra. do Rosário, 99, Vera Cruz de Minas, Pedro Leopoldo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <strong>Ver mapa</strong>
+        <span>O mapa é do Google, que pode usar cookies.</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="instagram" class="ig-sec">
+  <div class="wrap ig-grid">
+    <div class="ig-copy reveal">
+      <h2>Veja os treinos</h2>
+      <p>Bastidores, alunos e dicas de treino no Instagram.</p>
+      <a class="btn btn-ig-hot" href="https://www.instagram.com/personalmariaeduarda" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Seguir @personalmariaeduarda
+      </a>
+    </div>
+    <a class="ig-phone" href="https://www.instagram.com/personalmariaeduarda" target="_blank" rel="noopener" aria-label="Abrir o perfil @personalmariaeduarda no Instagram">
+      <video id="ig-video" muted loop playsinline preload="none" data-poster="img/instagram.webp" width="480" height="608">
+        <source src="img/instagram.mp4" type="video/mp4">
+      </video>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-big reveal">Vamos treinar?</p>
+    <div class="footer-actions">
+      <a class="btn btn-hot btn-xl" href="https://w.app/gt8bs0" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn btn-line-light btn-xl" href="https://www.instagram.com/personalmariaeduarda" target="_blank" rel="noopener">@personalmariaeduarda</a>
+    </div>
+    <div class="footer-info">
+      <div><span>Endereço</span>R. Nossa Sra. do Rosário, 99, Vera Cruz de Minas, Pedro Leopoldo – MG</div>
+      <div><span>Horários</span>Horário marcado pelo WhatsApp</div>
+      <div><span>Registro</span>CREF 054551-G/MG</div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copy">© 2026 Maria Eduarda, personal trainer.
+        <a href="politica-de-privacidade.html">Política de privacidade</a>
+        <button type="button" id="cookie-prefs" class="link-button">Preferências de cookies</button></p>
+      <p class="credit">Site por <a href="https://www.joaoteodorodev.com/" target="_blank" rel="noopener">joaoteodorodev.com</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://w.app/gt8bs0" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>
+</a>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
